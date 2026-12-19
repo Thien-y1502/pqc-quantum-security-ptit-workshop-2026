@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference the PTIT 2026 Post-Quantum Cryptography workshop demos, benchmarks, or slides, please cite this repository."
+type: software
+title: "Post-Quantum Cryptography: Quantum Threats, Standards, and Reproducible Experiments (PTIT Workshop 2026)"
+date-released: "2026-11-29"
+license-url: "https://github.com/Thien-y1502/pqc-quantum-security-ptit-workshop-2026/blob/main/NOTICE.md"
+repository-code: "https://github.com/Thien-y1502/pqc-quantum-security-ptit-workshop-2026"
+url: "https://buiphihung.vercel.app/en/resources/pqc-workshop"
+authors:
+  - family-names: "Bui"
+    given-names: "Phi Hung"
+    orcid: "https://orcid.org/0009-0002-0292-1017"
+    affiliation: "Posts and Telecommunications Institute of Technology (PTIT), Ho Chi Minh City, Vietnam"
+keywords:
+  - post-quantum-cryptography
+  - ml-kem
+  - ml-dsa
+  - slh-dsa
+  - nist-pqc
+  - ptit
